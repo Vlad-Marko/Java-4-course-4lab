@@ -18,7 +18,7 @@ class RectangleTest {
     }
 
     @Test
-    void shouldThrowExceptionForZeroOrNegativeRadius() {
+    void shouldThrowExceptionForInvalidDimensions() {
         assertThrows(InvalidShapeException.class, () -> new Rectangle(0, 1));
         assertThrows(InvalidShapeException.class, () -> new Rectangle(5,-5.0));
     }

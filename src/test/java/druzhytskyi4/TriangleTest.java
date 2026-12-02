@@ -16,7 +16,7 @@ class TriangleTest {
     }
 
     @Test
-    void shouldThrowExceptionForZeroOrNegativeRadius() {
+    void shouldThrowExceptionForInvalidDimensions() {
         assertThrows(InvalidShapeException.class, () -> new Triangle(0.0, 5, 100));
         assertThrows(InvalidShapeException.class, () -> new Triangle(40,-5.0,2000));
         assertThrows(InvalidShapeException.class, () -> new Triangle(40,5.0,-2000));
