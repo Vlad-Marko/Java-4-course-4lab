@@ -10,7 +10,7 @@ class RectangleTest {
     private static final double DELTA = 1e-6;
 
     @Test
-    void shouldCalculateAreaAndPerimeterForValidRadius() {
+    void shouldCalculateAreaAndPerimeterForValidDimensions() {
         Rectangle rectangle = new Rectangle(3, 4);
 
         assertEquals(3 * 4, rectangle.getArea(), DELTA);

@@ -7,8 +7,8 @@ public class Triangle implements Shape{
     public Triangle(double a, double b, double c) {
         if(a <= 0 || b <= 0 || c <= 0){
             throw new InvalidShapeException("Сторона менша за 0. недопустиме значення");
-        } else if (a + b < c) {
-            throw new InvalidShapeException("Сума катетів менша за гіпотенузу (c). недопустиме значення");
+        } else if (a + b <= c || a + c <= b || b + c <= a) {
+            throw new InvalidShapeException("Сума двох сторін менша за третю. Недопустиме значення");
 
         }
         this.a = a;
