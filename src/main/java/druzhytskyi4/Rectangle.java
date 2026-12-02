@@ -16,13 +16,11 @@ public class Rectangle  implements Shape{
 
     @Override
     public double getArea() {
-        // тут має бути ваш код
         return width * height;
     }
 
     @Override
     public double getPerimeter() {
-        // тут має бути ваш код
         return 2 * (width + height);
     }
 

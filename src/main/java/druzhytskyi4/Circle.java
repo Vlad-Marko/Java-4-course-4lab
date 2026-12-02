@@ -9,18 +9,16 @@ public class Circle implements Shape{
             throw new InvalidShapeException("Радіус менше 0. недопустиме значення.");
         }
         this.radius = radius;
-        // тут має бути ваш код
+
     }
 
     @Override
     public double getArea() {
-        // тут має бути ваш код
         return Math.PI * radius * radius;
     }
 
     @Override
     public double getPerimeter() {
-        // тут має бути ваш код
         return 2 * Math.PI * radius;
     }
 }
