@@ -24,7 +24,6 @@ public class Triangle implements Shape{
 
     @Override
     public double getPerimeter() {
-        // тут має бути ваш код
         return a + b + c;
     }
 }
